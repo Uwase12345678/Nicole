@@ -1,0 +1,126 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+}
+
+input, button, select{
+    padding: 10px;
+    margin: 5px;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    margin: 0;
+    padding: 30px;
+    color: #e2e8f0;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+/* ===== ADD BUTTON LINK ===== */
+a {
+    text-decoration: none;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+a:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+thead {
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+}
+
+th {
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* TABLE CELLS */
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    color: #e2e8f0;
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+    background: rgba(56, 189, 248, 0.1);
+    transition: 0.3s;
+}
+
+/* ===== DELETE BUTTON ===== */
+button {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+/* ===== EDIT LINK (inside table) ===== */
+td a {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: white;
+    margin-left: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+td a:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #d97706, #b45309);
+}
+
+/* ===== FORM ===== */
+form {
+    display: inline;
+}
